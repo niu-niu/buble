@@ -1,0 +1,17 @@
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+build/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+
+# Misc
+.env
+*.local/
+
+# Session logs
+*-workflow.txt
